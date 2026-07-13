@@ -1,0 +1,106 @@
+{
+  "backend": "gymnasium",
+  "config": {
+    "env_id": "FrozenLake-v1",
+    "episodes": 5000,
+    "max_steps": 100,
+    "alpha": 0.1,
+    "gamma": 0.95,
+    "epsilon_start": 1.0,
+    "epsilon_min": 0.01,
+    "epsilon_decay": 0.0015,
+    "eval_episodes": 500,
+    "seed": 42,
+    "is_slippery": false
+  },
+  "environment": {
+    "state_space": 16,
+    "action_space": 4,
+    "actions": {
+      "0": "LEFT",
+      "1": "DOWN",
+      "2": "RIGHT",
+      "3": "UP"
+    },
+    "reward": "FrozenLake gives reward 1 only when the agent reaches the goal; otherwise reward is 0."
+  },
+  "before_training": {
+    "episodes": 500.0,
+    "success_rate": 0.016,
+    "average_reward": 0.016,
+    "average_steps": 7.87
+  },
+  "after_training": {
+    "episodes": 500.0,
+    "success_rate": 1.0,
+    "average_reward": 1.0,
+    "average_steps": 6.0
+  },
+  "training": {
+    "final_100_episode_success_rate": 0.99,
+    "best_100_episode_success_rate": 1.0,
+    "mean_reward_all_episodes": 0.8476,
+    "final_epsilon": 0.01
+  },
+  "plots": {
+    "training_curve": "outputs\\q_learning_opengym_submission\\figures\\training_curve.png",
+    "before_after_comparison": "outputs\\q_learning_opengym_submission\\figures\\before_after_comparison.png",
+    "q_table_heatmap": "outputs\\q_learning_opengym_submission\\figures\\q_table_heatmap.png"
+  },
+  "demo": {
+    "path": "outputs\\q_learning_opengym_submission\\results\\final_agent_demo.txt",
+    "success": true,
+    "total_reward": 1.0,
+    "steps": 6,
+    "trajectory": [
+      {
+        "step": 1,
+        "state": 0,
+        "action": 1,
+        "action_name": "DOWN",
+        "next_state": 4,
+        "reward": 0.0
+      },
+      {
+        "step": 2,
+        "state": 4,
+        "action": 1,
+        "action_name": "DOWN",
+        "next_state": 8,
+        "reward": 0.0
+      },
+      {
+        "step": 3,
+        "state": 8,
+        "action": 2,
+        "action_name": "RIGHT",
+        "next_state": 9,
+        "reward": 0.0
+      },
+      {
+        "step": 4,
+        "state": 9,
+        "action": 1,
+        "action_name": "DOWN",
+        "next_state": 13,
+        "reward": 0.0
+      },
+      {
+        "step": 5,
+        "state": 13,
+        "action": 2,
+        "action_name": "RIGHT",
+        "next_state": 14,
+        "reward": 0.0
+      },
+      {
+        "step": 6,
+        "state": 14,
+        "action": 2,
+        "action_name": "RIGHT",
+        "next_state": 15,
+        "reward": 1.0
+      }
+    ]
+  }
+}

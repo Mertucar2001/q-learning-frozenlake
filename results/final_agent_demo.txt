@@ -1,0 +1,42 @@
+Final Agent Demonstration
+Environment: FrozenLake-v1 (is_slippery=False)
+Policy: greedy action from learned Q-table
+Map symbols: S=start, F=frozen safe tile, H=hole, G=goal, A=agent
+
+Initial state:
+AFFF
+FHFH
+FFFH
+HFFG
+Step 1: state=0, action=DOWN, next_state=4, reward=0.0
+SFFF
+AHFH
+FFFH
+HFFG
+Step 2: state=4, action=DOWN, next_state=8, reward=0.0
+SFFF
+FHFH
+AFFH
+HFFG
+Step 3: state=8, action=RIGHT, next_state=9, reward=0.0
+SFFF
+FHFH
+FAFH
+HFFG
+Step 4: state=9, action=DOWN, next_state=13, reward=0.0
+SFFF
+FHFH
+FFFH
+HAFG
+Step 5: state=13, action=RIGHT, next_state=14, reward=0.0
+SFFF
+FHFH
+FFFH
+HFAG
+Step 6: state=14, action=RIGHT, next_state=15, reward=1.0
+SFFF
+FHFH
+FFFH
+HFFA
+
+Episode result: total_reward=1.0, success=True
